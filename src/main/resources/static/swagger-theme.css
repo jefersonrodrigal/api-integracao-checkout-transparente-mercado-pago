@@ -1,0 +1,122 @@
+/*
+ * Tema do Swagger UI desta API (carregado pelo SwaggerThemeTransformer).
+ * Mantém as cores dos métodos HTTP do Swagger, que já são convenção, e muda a moldura da página.
+ * Funciona nos dois modos do Swagger UI: claro (padrão) e escuro (classe dark-mode no <html>).
+ */
+:root {
+  --mp-blue: #009ee3;
+  --mp-navy: #0b2240;
+  --mp-ink: #1f2933;
+  --mp-muted: #5c6b7a;
+  --mp-surface: #f5f8fb;
+  --mp-card: #ffffff;
+  --mp-border: #dde5ee;
+}
+html.dark-mode {
+  --mp-ink: #e6edf3;
+  --mp-muted: #9aa8b6;
+  --mp-card: rgba(255, 255, 255, .04);
+  --mp-border: rgba(255, 255, 255, .12);
+}
+
+html:not(.dark-mode) body {
+  background: var(--mp-surface);
+}
+
+/* Barra superior: nome da API no lugar do logo do Swagger e sem o campo de URL da especificação */
+.swagger-ui .topbar {
+  background: var(--mp-navy);
+  border-bottom: 4px solid var(--mp-blue);
+  padding: 12px 0;
+}
+.swagger-ui .topbar .topbar-wrapper .link svg,
+.swagger-ui .topbar .topbar-wrapper .link img,
+.swagger-ui .topbar .download-url-wrapper {
+  display: none;
+}
+.swagger-ui .topbar .topbar-wrapper .link::after {
+  content: "Mercado Pago API";
+  color: #fff;
+  font: 700 20px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  letter-spacing: .2px;
+}
+
+/* Cabeçalho com título, versão e descrição */
+.swagger-ui .information-container {
+  background: var(--mp-card);
+  border: 1px solid var(--mp-border);
+  border-radius: 8px;
+  margin-top: 24px;
+  padding: 8px 24px 16px;
+}
+html:not(.dark-mode) .swagger-ui .information-container {
+  box-shadow: 0 1px 3px rgba(11, 34, 64, .08);
+}
+html:not(.dark-mode) .swagger-ui .info .title {
+  color: var(--mp-navy);
+}
+.swagger-ui .info .title small.version-stamp {
+  background: var(--mp-blue);
+}
+.swagger-ui .info .description p,
+.swagger-ui .info .description li {
+  color: var(--mp-ink);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.swagger-ui .info a {
+  color: var(--mp-blue);
+}
+
+/* Filtro por grupo */
+.swagger-ui .filter-container .operation-filter-input {
+  border: 1px solid var(--mp-border);
+  border-radius: 6px;
+  padding: 8px 12px;
+}
+.swagger-ui .filter-container .operation-filter-input:focus {
+  outline: 2px solid var(--mp-blue);
+}
+
+/* Grupos (tags) */
+.swagger-ui .opblock-tag {
+  border-bottom: 1px solid var(--mp-border);
+}
+html:not(.dark-mode) .swagger-ui .opblock-tag {
+  color: var(--mp-navy);
+}
+.swagger-ui .opblock-tag small {
+  color: var(--mp-muted);
+}
+
+/* Operações */
+.swagger-ui .opblock {
+  border-radius: 6px;
+}
+html:not(.dark-mode) .swagger-ui .opblock {
+  box-shadow: 0 1px 2px rgba(11, 34, 64, .06);
+}
+.swagger-ui .opblock .opblock-summary-description {
+  color: var(--mp-ink);
+  font-weight: 500;
+}
+
+/* Botões principais */
+.swagger-ui .btn.execute {
+  background: var(--mp-blue);
+  border-color: var(--mp-blue);
+}
+.swagger-ui .btn.try-out__btn {
+  border-color: var(--mp-blue);
+  color: var(--mp-blue);
+}
+.swagger-ui .btn.try-out__btn.cancel {
+  border-color: #c0392b;
+  color: #c0392b;
+}
+
+/* Seção de schemas */
+html:not(.dark-mode) .swagger-ui section.models {
+  background: var(--mp-card);
+  border-color: var(--mp-border);
+}

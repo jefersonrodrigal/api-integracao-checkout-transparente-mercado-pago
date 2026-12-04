@@ -1,0 +1,62 @@
+### Maven / Spring Boot ###
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+.mvn/wrapper/maven-wrapper.jar
+HELP.md
+
+### Credenciais locais ###
+# Tokens e segredos ficam no .env (lido pelo application.yaml); só o modelo sem valores vai ao repositório.
+.env
+.env.*
+!.env.exemplo
+# Certificados e chaves privadas
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+### Claude Code (configuração local) ###
+# launch.json tem caminhos absolutos desta máquina; settings.local.json guarda permissões pessoais.
+.claude/launch.json
+.claude/settings.local.json
+
+### Logs e arquivos da JVM ###
+*.log
+logs/
+hs_err_pid*
+replay_pid*
+
+### Sistema operacional ###
+.DS_Store
+Thumbs.db
+desktop.ini
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/

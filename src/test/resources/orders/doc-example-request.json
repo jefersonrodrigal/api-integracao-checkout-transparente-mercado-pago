@@ -1,0 +1,60 @@
+{
+  "type": "online",
+  "external_reference": "ext_ref_1234",
+  "transactions": {
+    "payments": [
+      {
+        "amount": "24.50",
+        "payment_method": {
+          "id": "visa",
+          "type": "credit_card",
+          "token": "12345",
+          "installments": 1,
+          "statement_descriptor": "My Store"
+        },
+        "expiration_time": "P3Y6M4DT12H30M5S",
+        "date_of_expiration": "2027-12-31T10:00:00.000-04:00"
+      }
+    ]
+  },
+  "payer": {
+    "email": "test_payer@example.com",
+    "entity_type": "individual",
+    "first_name": "João",
+    "last_name": "Silva",
+    "identification": { "type": "CPF", "number": "19119119100" },
+    "phone": { "area_code": "11", "number": "98765-4321" },
+    "address": {
+      "zip_code": "06233-903", "street_name": "Rua Teste", "street_number": "3003", "neighborhood": "Bonfim",
+      "state": "SP", "city": "Osasco", "complement": "Apto 303"
+    }
+  },
+  "shipment": {
+    "address": {
+      "zip_code": "06233-903", "street_name": "Rua Teste", "street_number": "3003", "neighborhood": "Bonfim",
+      "city": "Osasco", "state": "SP", "complement": "Apto 303"
+    }
+  },
+  "total_amount": "50.00",
+  "capture_mode": "automatic",
+  "processing_mode": "automatic",
+  "expiration_time": "PT2H",
+  "description": "Smartphone",
+  "integration_data": {
+    "integrator_id": "dev_123",
+    "platform_id": "1234567890",
+    "sponsor": { "id": "<YOUR_SPONSOR_ID>" }
+  },
+  "items": [
+    {
+      "title": "Smartphone", "unit_price": "24.50", "quantity": 1, "description": "Smartphone",
+      "external_code": "1234",
+      "picture_url": "https://http2.mlstatic.com/resources/frontend/statics/growth-sellers-landings/device-mlb-point-i_medium2x.png",
+      "category_id": "MLB1055", "type": "MLB1055", "warranty": true, "event_date": "2014-06-28T16:53:03.176-04:00"
+    }
+  ],
+  "config": {
+    "location": { "state_id": "BR-SP" },
+    "online": { "transaction_security": { "validation": "on_fraud_risk", "liability_shift": "required" } }
+  }
+}

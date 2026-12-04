@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: checkouttransparente
+  config:
+    import: optional:file:.env[.properties]
+
+mercadopago:
+  base-url: https://api.mercadopago.com
+  access-token: ${MP_ACCESS_TOKEN:}
+  connect-timeout: 10s
+  read-timeout: 30s
+
+springdoc:
+  swagger-ui:
+    path: /api/v1/docs
+    # grupos e rotas na ordem definida no OpenApiConfig (sem tags-sorter nem operations-sorter)
+    display-request-duration: true
+    doc-expansion: none
+    filter: true
+    try-it-out-enabled: true
+    default-models-expand-depth: 0
+    syntax-highlight:
+      theme: monokai
+  api-docs:
+    path: /api/v1/doc-json
+  packages-to-scan: io.github.jefersonrodrigal.checkouttransparente.presentation.controllers
